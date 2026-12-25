@@ -1,0 +1,9 @@
+{
+  "name": "exaone-relay",
+  "version": "0.1.0",
+  "private": true,
+  "description": "EXAONE API의 초당 1회 제한을 대신 맞춰 주는 로컬 중계 서버",
+  "type": "module",
+  "license": "MIT",
+  "scripts": { "start": "bun relay.ts", "test": "bun test" }
+}
